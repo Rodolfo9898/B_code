@@ -120,6 +120,6 @@ no 32-bit C library is needed. Running `a.out` needs an x86 Linux (or a Linux co
 
 - The B subject, version 1.2, chapter *Mandatory part*: the attachment `brt0.o` and the
   `compile()` function.
-- K. Thompson, *Users' Reference to B*, Bell Laboratories, MM-72-1271-1, 1972.
-- Git submodules - https://git-scm.com/book/en/v2/Git-Tools-Submodules
-- `man 2 syscall`, `man objdump`, `man ld`
+- K. Thompson, [*Users' Reference to B*](https://en.wikipedia.org/wiki/B_%28programming_language%29), Bell Laboratories, MM-72-1271-1, 1972.
+- [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
+- [`man 2 syscall`](https://man7.org/linux/man-pages/man2/syscall.2.html), [`man objdump`](https://man.archlinux.org/man/objdump), [`man ld`](https://man.archlinux.org/man/ld)
